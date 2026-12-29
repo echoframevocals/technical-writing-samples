@@ -41,4 +41,4 @@ Validating before transforming keeps errors close to their cause and makes the s
 ---
 
 ## Services
-READMEs, API documentation, tutorials, release notes, and editing for clarity. Contact: jbiougra@gmail.com · Morocco (remote)
+READMEs, API documentation, tutorials, release notes, and editing for clarity. Contact: empiredistribution01@gmail.com · Morocco (remote)
